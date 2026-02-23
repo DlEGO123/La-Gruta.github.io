@@ -1,0 +1,11 @@
+body {
+    background-image: url(fotos/fondo.jpg);
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+button {
+    background-color: rgb(103, 104, 104);
+    font-family: cursive;
+    border: none;
+}
